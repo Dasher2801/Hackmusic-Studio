@@ -23,6 +23,8 @@ This project requires absolutely no dependencies, no Node.js, and no local serve
 2. Simply open `index.html` in any modern web browser.
 3. Click a few blocks in the grid to draw a pattern.
 4. Press **Start** and adjust the BPM slider to your liking.
+or just click on this link
+1. https://dasher2801.github.io/Hackmusic-Studio/
 
 ## 🛠️ Technical Background
 The biggest challenge with browser-based audio is timing. Native JavaScript functions like `setInterval` or `setTimeout` are simply not accurate enough for fluid music playback, as the main thread can easily be blocked or delayed.
